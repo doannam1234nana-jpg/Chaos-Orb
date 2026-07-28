@@ -166,11 +166,11 @@ public final class ChaosEffects {
     };
 
     public static final ChaosEffect TELEPORT = (level, pos, thrower, random) -> {
-        if (thrower != null) {
+        if (thrower instanceof LivingEntity livingThrower) {
             double dx = (random.nextDouble() - 0.5) * 10;
             double dz = (random.nextDouble() - 0.5) * 10;
             level.sendParticles(ParticleTypes.PORTAL, thrower.getX(), thrower.getY() + 1, thrower.getZ(), 30, 0.3, 0.5, 0.3, 0.05);
-            thrower.randomTeleport(thrower.getX() + dx, thrower.getY() + random.nextInt(3), thrower.getZ() + dz, true);
+            livingThrower.randomTeleport(thrower.getX() + dx, thrower.getY() + random.nextInt(3), thrower.getZ() + dz, true);
             level.playSound(null, thrower.blockPosition(), SoundEvents.ENDERMAN_TELEPORT, SoundSource.PLAYERS, 1.0F, 1.0F);
         }
         sendMessage(thrower, "message.chaosorb.effect.teleport");
