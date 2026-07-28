@@ -1,0 +1,16 @@
+{
+  "item.chaosorb.chaos_orb": "Chaos Orb",
+  "itemGroup.chaosorb.chaos_tab": "Chaos Orb",
+
+  "message.chaosorb.effect.lightning": "\u26a1 A bolt of lightning crashes down!",
+  "message.chaosorb.effect.firework": "\u2728 The orb bursts into fireworks!",
+  "message.chaosorb.effect.buff": "\u2b50 You feel a surge of good luck!",
+  "message.chaosorb.effect.quirk": "\ud83d\ude35 Something strange happens to you...",
+  "message.chaosorb.effect.loot": "\ud83d\udcb0 Treasure spills out of the orb!",
+  "message.chaosorb.effect.mobs": "\ud83d\udc23 A flock of critters appears!",
+  "message.chaosorb.effect.flowers": "\ud83c\udf3c Flowers bloom around you!",
+  "message.chaosorb.effect.teleport": "\ud83c\udf00 You are yanked through space!",
+  "message.chaosorb.effect.rain": "\ud83c\udf27 The sky darkens and rain begins to fall!",
+  "message.chaosorb.effect.glow": "\ud83d\udc41 Nearby creatures start glowing!",
+  "message.chaosorb.effect.chain": "\ud83d\udca5 CHAOS CASCADE! Multiple effects trigger at once!"
+}

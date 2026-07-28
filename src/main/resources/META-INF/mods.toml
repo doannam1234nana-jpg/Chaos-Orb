@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/doannam1234nana-jpg/chaosorb/issues"
+
+[[mods]]
+modId="chaosorb"
+version="${file.jarVersion}"
+displayName="Chaos Orb"
+#logoFile="logo.png"
+credits="Made with Claude"
+authors="YourName"
+description='''
+Throw the Chaos Orb and unleash chaos! Every throw triggers one of many
+random magical effects: lightning strikes, fireworks, lucky buffs, silly
+curses, bonus loot, friendly mob showers, flower bursts, short teleports,
+sudden rain, glowing enemies - or a chain reaction of several at once.
+'''
+
+[[dependencies.chaosorb]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.chaosorb]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

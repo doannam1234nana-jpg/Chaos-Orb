@@ -1,0 +1,16 @@
+{
+  "item.chaosorb.chaos_orb": "Quả Cầu Hỗn Loạn",
+  "itemGroup.chaosorb.chaos_tab": "Quả Cầu Hỗn Loạn",
+
+  "message.chaosorb.effect.lightning": "\u26a1 Một tia sét giáng xuống!",
+  "message.chaosorb.effect.firework": "\u2728 Quả cầu nổ tung thành pháo hoa!",
+  "message.chaosorb.effect.buff": "\u2b50 Bạn cảm thấy một luồng may mắn!",
+  "message.chaosorb.effect.quirk": "\ud83d\ude35 Có gì đó kỳ lạ xảy ra với bạn...",
+  "message.chaosorb.effect.loot": "\ud83d\udcb0 Kho báu tràn ra từ quả cầu!",
+  "message.chaosorb.effect.mobs": "\ud83d\udc23 Một đàn thú nhỏ xuất hiện!",
+  "message.chaosorb.effect.flowers": "\ud83c\udf3c Hoa nở rộ xung quanh bạn!",
+  "message.chaosorb.effect.teleport": "\ud83c\udf00 Bạn bị kéo xuyên không gian!",
+  "message.chaosorb.effect.rain": "\ud83c\udf27 Bầu trời tối sầm và mưa bắt đầu rơi!",
+  "message.chaosorb.effect.glow": "\ud83d\udc41 Sinh vật xung quanh bắt đầu phát sáng!",
+  "message.chaosorb.effect.chain": "\ud83d\udca5 THÁC HỖN LOẠN! Nhiều hiệu ứng kích hoạt cùng lúc!"
+}
